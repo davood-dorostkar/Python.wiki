@@ -61,6 +61,8 @@ element = browser.find_element(By.CSS_SELECTOR, "element_css_selector")
 element = browser.find_element(By.XPATH, "element_xpath")
 ```
 ## Select with Xpath
+[more info](https://www.browserstack.com/guide/xpath-in-selenium)
+
 absolute path:
 ```
 html/body/form/input[3]
@@ -97,4 +99,9 @@ box.send_keys(text)
 ## Hit a button
 ```
 btn.click()
+```
+## Hit Enter key
+```
+from selenium.webdriver.common.keys import Keys
+searchBox.send_keys(Keys.ENTER)
 ```
