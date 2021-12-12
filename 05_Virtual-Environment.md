@@ -12,3 +12,7 @@ python -m venv envName
 source envName/Scripts/activate 
 deactivate 
 ```
+## Export 
+```
+pip freeze > requirements.txt
+```
