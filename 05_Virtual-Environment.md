@@ -3,12 +3,12 @@
 python -m pip install --user virtualenv 
 ```
 ## Make V-env
-> run it in destination path
+> It will make a folder named `envName` in the current directory with all required files.
 ```
 python -m venv envName 
 ```
 ## Use V-env
 ```
-source ../bin/activate 
+source envName/Scripts/activate 
 deactivate 
 ```
