@@ -29,3 +29,8 @@ print(x)
 ```
 mylist[-1]
 ```
+If there is a single element list, you can get it out with:
+```
+mylist = ['name']
+[element] = mylist
+```
