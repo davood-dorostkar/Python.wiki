@@ -58,3 +58,13 @@ def natural_keys(text):
 
 listOfImages.sort(key=natural_keys)
 ```
+## JSON
+convert a json string into a real dictionary:
+```
+newDict = jsonString.decode("utf-8")
+newDict = json.loads(newDict)
+```
+now you can get values by key names:
+```
+newDict['mykey']
+```
