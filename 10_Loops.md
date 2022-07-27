@@ -13,7 +13,7 @@ for idx, item in enumerate(mylist):
 ### Check if last item in loop
 ```
 for j, value in enumerate(label):
-    newFile.write(value)
+    newFile.write(f'{value}')
     if j != len(label) - 1:
         newFile.write(' ')
 ```
