@@ -41,18 +41,6 @@ If there is a single element list, you can get it out with:
 mylist = ['name']
 [element] = mylist
 ```
-### Include index in the loop
-Non-pythonic:
-```
-for idx in range(len(mylist)):
-    print(mylist[idx])
-```
-Pythonic:
-```
-for idx, item in enumerate(mylist):
-    print(idx)
-    print(item)
-```
 ## Sorting
 ### Natural (human) sorting
 ```
