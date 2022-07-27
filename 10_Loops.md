@@ -11,6 +11,7 @@ for idx, item in enumerate(mylist):
     print(item)
 ```
 ### Check if last item in loop
+Note: `write` can only receive strings, so you should first convert the value with `f'{value}'`
 ```
 for j, value in enumerate(label):
     newFile.write(f'{value}')
