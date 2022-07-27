@@ -24,6 +24,13 @@ print(x)
 
 ## ['apple', 'banana', 'cherry', 'orange']
 ```
+### ASCII
+convert string to its ascii codes
+```
+for character in "1 0.1 0.2 0.3 0.4":
+    ascii_values.append(ord(character))
+print('\n', ascii_values)
+```
 ## Lists
 ### Last element
 ```
