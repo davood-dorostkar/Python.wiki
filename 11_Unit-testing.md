@@ -44,4 +44,9 @@ def test_user_equal(self):
 ```
 python test_user.py
 ```
+### Show real vs expected value
+```
+self.longMessage = True
+self.assertEqual(expected_age, actual_age)
+```
 [reference](https://codefather.tech/blog/write-unit-test-python/)
