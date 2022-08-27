@@ -2,7 +2,7 @@
 ```
 import datetime
 
-DateTime = datetime.datetime(2004, 10, 22, 14, 34, 54, tzinfo = tehrna, locale = 'fa_IR')
+DateTime = datetime.datetime(2004, 10, 22, 14, 34, 54, tzinfo = tehran, locale = 'fa_IR')
 ```
 ### Get current datetime in Jalali:
 ```
