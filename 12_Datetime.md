@@ -1,0 +1,26 @@
+### Get current datetime obj:
+```
+import datetime
+
+DateTime = datetime.datetime(2004, 10, 22, 14, 34, 54, tzinfo = tehrna, locale = 'fa_IR')
+```
+### Get current datetime in Jalali:
+```
+import jdatetime
+
+jdatetime.datetime.now()
+```
+### Get datetime in specific string format:
+```
+jdatetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+```
+### Convert naive datetime to location-aware:
+```
+TIME_ZONE = "Asia/Tehran"
+date = jdatetime.datetime.now()
+
+def Naive2TehranTime(date):
+    tehran = timezone(TIME_ZONE)
+    awaretz = tehran.localize(date, is_dst=True)
+    return awaretz
+```
