@@ -40,3 +40,20 @@ for file in files:
 ```
     fp.close
 ```
+### Read JSON file
+read file and select data by its `key`:
+```
+import json
+
+with open("followers.json", "r") as read_file:
+    data = json.load(read_file)
+    data = data['relationships_followers']
+    strlist =[]
+    for item in data:
+        strlist.append(item['string_list_data'])
+```
+### Write JSON file
+```
+with open("targets.json", "w") as data_file:
+    json.dump(ExistingJsonObject, data_file, indent=1)
+```
