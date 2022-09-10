@@ -16,6 +16,7 @@ jdatetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 ```
 ### Convert naive datetime to location-aware:
 ```
+from pytz import timezone
 TIME_ZONE = "Asia/Tehran"
 date = jdatetime.datetime.now()
 
