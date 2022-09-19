@@ -15,3 +15,9 @@ pip install --upgrade flake8
 pip install --upgrade autopep8
 ```
 3. Make sure all python directories such as `scripts` and `lib\site-packages` are on `PATH`
+
+4. In VSCode preferences, add:
+```
+  "python.formatting.provider": "autopep8",
+  "python.formatting.autopep8Args": ["--max-line-length=150", "--ignore", "E402"],
+```
