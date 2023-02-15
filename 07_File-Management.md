@@ -58,8 +58,9 @@ with open("targets.json", "w") as data_file:
     json.dump(ExistingJsonObject, data_file, indent=1)
 ```
 ### CSV
-import csv
+
 ```
+import csv
 with open('targets.csv', 'w', newline='', encoding='UTF8') as fileData:
     writer = csv.writer(fileData)
     for item in List:
