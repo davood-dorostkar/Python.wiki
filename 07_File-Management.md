@@ -57,3 +57,14 @@ with open("followers.json", "r") as read_file:
 with open("targets.json", "w") as data_file:
     json.dump(ExistingJsonObject, data_file, indent=1)
 ```
+### CSV
+import csv
+```
+with open('targets.csv', 'w', newline='', encoding='UTF8') as fileData:
+    writer = csv.writer(fileData)
+    for item in List:
+        writer.writerow([item])
+```
+> if you do not add `newline=''`, it generates extra blank cells.
+
+> if the item is a string and you do not give the item like `[item]` to the function, it breaks the string and puts every character in a cell.
