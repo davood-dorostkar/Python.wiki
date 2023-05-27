@@ -1,23 +1,23 @@
 ## Dictionary
 ### Remove item from Dict
-```
+```py
 dict.del('item')
 ```
 or
-```
+```py
 dict.pop('item')
 ```
 ### Loops in dictionary
-```
+```py
 for key, value in dict:
 ```
 ## Strings
 ### Check beginning of string
-```
+```py
 if str.startswith("label")
 ```
 ### Split
-```
+```py
 txt = "apple#banana#cherry#orange"
 x = txt.split("#")
 print(x)
@@ -26,24 +26,24 @@ print(x)
 ```
 ### ASCII
 convert string to its ascii codes
-```
+```py
 for character in "1 0.1 0.2 0.3 0.4":
     ascii_values.append(ord(character))
 print('\n', ascii_values)
 ```
 ## Lists
 ### Last element
-```
+```py
 mylist[-1]
 ```
 If there is a single element list, you can get it out with:
-```
+```py
 mylist = ['name']
 [element] = mylist
 ```
 ## Sorting
 ### Natural (human) sorting
-```
+```py
 def atoi(text):
     return int(text) if text.isdigit() else text
 
@@ -55,16 +55,16 @@ listOfImages.sort(key=natural_keys)
 ```
 ## JSON
 convert a json string into a real dictionary:
-```
+```py
 newDict = jsonString.decode("utf-8")
 newDict = json.loads(newDict)
 ```
 now you can get values by key names:
-```
+```py
 newDict['mykey']
 ```
 ## Check data type
-```
+```py
 a = [1, 2, 3, 4]
 isinstance(a, list)
    True
