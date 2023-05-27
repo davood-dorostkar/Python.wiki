@@ -1,21 +1,21 @@
 ### Get current datetime obj:
-```
+```py
 import datetime
 
 DateTime = datetime.datetime(2004, 10, 22, 14, 34, 54, tzinfo = tehran, locale = 'fa_IR')
 ```
 ### Get current datetime in Jalali:
-```
+```py
 import jdatetime
 
 jdatetime.datetime.now()
 ```
 ### Get datetime in specific string format:
-```
+```py
 jdatetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
 ```
 ### Convert naive datetime to location-aware:
-```
+```py
 from pytz import timezone
 TIME_ZONE = "Asia/Tehran"
 date = jdatetime.datetime.now()
