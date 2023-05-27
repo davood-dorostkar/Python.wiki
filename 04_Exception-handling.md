@@ -1,12 +1,12 @@
 ## Simple exception
-```
+```py
 try:
     code a
 except Exception as e:
     return(e)
 ```
 ## Multiple sequential exceptions
-```
+```py
 try:
     code a
 except ExplicitException:
@@ -24,7 +24,7 @@ except ExplicitException:
             pass
 ```
 or using logical operators:
-```
+```py
 def a():
     try: # a code
     except: pass # or raise
