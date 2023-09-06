@@ -41,6 +41,16 @@ If there is a single element list, you can get it out with:
 mylist = ['name']
 [element] = mylist
 ```
+### Dynamically make a list
+```py
+n=5
+p=[1.0/n] * n
+
+print p
+```
+```py
+[0.2, 0.2, 0.2, 0.2, 0.2]
+```
 ## Sorting
 ### Natural (human) sorting
 ```py
