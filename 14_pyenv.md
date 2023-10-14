@@ -4,11 +4,9 @@ pyenv is a wonderful tool for managing and switching between multiple Python ver
 ```
 sudo apt install -y make build-essential libssl-dev zlib1g-dev \
 libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev \
-libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl
-```
-```
-sudo apt install -y liblzma-dev python3-tk sqlite3 bzip2 libssl-dev \
-lib32readline8 lib32readline-dev libncurses5-dev libncursesw5-dev 
+libncursesw5-dev xz-utils tk-dev libffi-dev liblzma-dev python-openssl \
+python-tk python3-tk sqlite3 bzip2  \
+lib32readline8 lib32readline-dev libncurses5-dev 
 ```
 ### Install pyenv
 ```
