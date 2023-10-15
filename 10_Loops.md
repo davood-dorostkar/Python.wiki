@@ -24,13 +24,13 @@ for key, value in instance.__dict__.items():
     print(key," ", value)
 ```
 ### Perform operation without index
-```
+```py
 for _ in range(5):
     # Your operation here
     print("Performing the operation")
 ```
 ### Loop for specific amount of time
-```
+```py
 import time
 
 duration = 5
