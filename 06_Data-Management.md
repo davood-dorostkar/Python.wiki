@@ -51,6 +51,10 @@ print p
 ```py
 [0.2, 0.2, 0.2, 0.2, 0.2]
 ```
+### Make a list over a loop:
+```
+new_list = [2*element for element in my_list]
+```
 ## Sorting
 ### Natural (human) sorting
 ```py
