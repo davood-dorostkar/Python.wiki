@@ -23,3 +23,20 @@ for j, value in enumerate(label):
 for key, value in instance.__dict__.items():
     print(key," ", value)
 ```
+### Perform operation without index
+```
+for _ in range(5):
+    # Your operation here
+    print("Performing the operation")
+```
+### Loop for specific amount of time
+```
+import time
+
+duration = 5
+start_time = time.time()
+
+while time.time() - start_time < duration:
+    print("Performing the operation")
+    time.sleep(0.1)
+```
