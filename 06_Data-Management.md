@@ -52,7 +52,7 @@ print p
 [0.2, 0.2, 0.2, 0.2, 0.2]
 ```
 ### Make a list over a loop:
-```
+```py
 new_list = [2*element for element in my_list]
 ```
 ## Sorting
