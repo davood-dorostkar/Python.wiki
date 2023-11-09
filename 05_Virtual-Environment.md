@@ -16,3 +16,7 @@ deactivate
 ```py
 pip freeze > requirements.txt
 ```
+## Show current running v env
+```
+pip -V
+```
