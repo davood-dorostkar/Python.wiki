@@ -11,6 +11,11 @@ dict.pop('item')
 ```py
 for key, value in dict:
 ```
+### full iteration
+```
+for i, (k, v) in enumerate(example_dict.items()):
+    print(i, k, v)
+```
 ## Strings
 ### Check beginning of string
 ```py
