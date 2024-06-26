@@ -12,7 +12,7 @@ dict.pop('item')
 for key, value in dict:
 ```
 ### full iteration
-```
+```py
 for i, (k, v) in enumerate(example_dict.items()):
     print(i, k, v)
 ```
