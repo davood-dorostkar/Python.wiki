@@ -8,10 +8,15 @@ or
 dict.pop('item')
 ```
 ### Loops in dictionary
+by default loops iterate over dictionary keys:
 ```py
-for key, value in dict:
+for key in dict:
 ```
-### full iteration
+if you want both key and value:
+```py
+for key, value in dict.items():
+```
+if you also need index:
 ```py
 for i, (k, v) in enumerate(example_dict.items()):
     print(i, k, v)
