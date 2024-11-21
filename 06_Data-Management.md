@@ -1,3 +1,16 @@
+## Assignment
+multiple assignment:
+```py
+x, y, z = 1, 2, 3
+x = y = z = 10
+```
+variable lenght assignment:
+```py
+x, *y, z = [1, 2, 3, 4, 5]
+print(x)  # Output: 1
+print(y)  # Output: [2, 3, 4]
+print(z)  # Output: 5
+```
 ## Dictionary
 ### Remove item from Dict
 ```py
