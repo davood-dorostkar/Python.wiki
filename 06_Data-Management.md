@@ -78,6 +78,25 @@ print p
 ```py
 new_list = [2*element for element in my_list]
 ```
+### pop():
+- `index` (optional): The position of the element to remove. If omitted, the last element is removed.
+- Returns: The removed element.
+
+1. **Pop the last element (default):**
+   ```python
+   numbers = [10, 20, 30, 40]
+   last = numbers.pop()
+   print(last)         # Output: 40
+   print(numbers)      # Output: [10, 20, 30]
+   ```
+
+2. **Pop a specific element by index:**
+   ```python
+   numbers = [10, 20, 30, 40]
+   second = numbers.pop(1)  # Removes the element at index 1
+   print(second)       # Output: 20
+   print(numbers)      # Output: [10, 30, 40]
+   ```
 ## Sorting
 ### Natural (human) sorting
 ```py
